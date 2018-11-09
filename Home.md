@@ -17,4 +17,4 @@
 * Met Shefali ma'am and Mohit sir regarding the congestion window calculation wherein segment size was used.
 * We decided on the topology and started with dumbbell topology using the source given by Shefali ma'am.
 * The ns3-dev-gfc-helper repository has been used in further implementation.
-* The graphs for modified TCP Timely code were generated using dumbbell topology.
+* The graphs for modified TCP Timely code were generated using dumbbell topology but couldn't get meaningful ones.
